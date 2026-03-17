@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|solutionrelative:attendancelog.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|solutionrelative:attendancelog.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.infrastructure\\dbcontext\\attendancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|solutionrelative:attendancelog.infrastructure\\dbcontext\\attendancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.infrastructure\\attendancelog.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|solutionrelative:attendancelog.infrastructure\\attendancelog.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.api\\attendancelog.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2A6CDBF-F6F6-1B23-7CC9-52BD571F4C61}|AttendanceLog.Api\\AttendanceLog.Api.csproj|solutionrelative:attendancelog.api\\attendancelog.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3FC7717-C8AB-FB5B-FE35-7023208C1A8A}|AttendanceLog.Domain\\AttendanceLog.Domain.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3FC7717-C8AB-FB5B-FE35-7023208C1A8A}|AttendanceLog.Domain\\AttendanceLog.Domain.csproj|solutionrelative:attendancelog.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF9AD834-BDAA-EE8A-025E-26D472E96CE7}|AttendanceLog.Application\\AttendanceLog.Application.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF9AD834-BDAA-EE8A-025E-26D472E96CE7}|AttendanceLog.Application\\AttendanceLog.Application.csproj|solutionrelative:attendancelog.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|c:\\users\\aswin\\source\\repos\\attendancelog\\attendancelog.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1DE1081-9FDC-ED46-9161-1EE02B7A3D91}|AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj|solutionrelative:attendancelog.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttendanceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\dbcontext\\AttendanceDbContext.cs",
+              "RelativeDocumentMoniker": "AttendanceLog.Infrastructure\\dbcontext\\AttendanceDbContext.cs",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\dbcontext\\AttendanceDbContext.cs",
+              "RelativeToolTip": "AttendanceLog.Infrastructure\\dbcontext\\AttendanceDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:33:18.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\Program.cs",
+              "RelativeDocumentMoniker": "AttendanceLog.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\Program.cs",
+              "RelativeToolTip": "AttendanceLog.Api\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:21:17.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "AttendanceLog.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\appsettings.json",
+              "RelativeToolTip": "AttendanceLog.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T04:10:06.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttendanceLog.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj",
+              "RelativeToolTip": "AttendanceLog.Infrastructure\\AttendanceLog.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T03:54:15.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttendanceLog.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\AttendanceLog.Api.csproj",
+              "RelativeDocumentMoniker": "AttendanceLog.Api\\AttendanceLog.Api.csproj",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Api\\AttendanceLog.Api.csproj",
+              "RelativeToolTip": "AttendanceLog.Api\\AttendanceLog.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T03:52:17.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "AttendanceLog.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Domain\\Class1.cs",
+              "RelativeToolTip": "AttendanceLog.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:32:48.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "AttendanceLog.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Application\\Class1.cs",
+              "RelativeToolTip": "AttendanceLog.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:32:09.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "AttendanceLog.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\aswin\\source\\repos\\AttendanceLog\\AttendanceLog.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "AttendanceLog.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:31:20.863Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
